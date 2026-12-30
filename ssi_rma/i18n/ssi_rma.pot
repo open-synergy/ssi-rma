@@ -805,6 +805,15 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_rma
+#: model:ir.model.fields,help:ssi_rma.field_rma_customer__note
+#: model:ir.model.fields,help:ssi_rma.field_rma_order_mixin__note
+#: model:ir.model.fields,help:ssi_rma.field_rma_supplier__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_rma
 #: model:ir.model.fields,field_description:ssi_rma.field_link_stock_move_rma_line__id
 #: model:ir.model.fields,field_description:ssi_rma.field_rma_customer__id
 #: model:ir.model.fields,field_description:ssi_rma.field_rma_customer_line__id
@@ -1338,6 +1347,18 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_rma.field_rma_order_mixin__partner_id
 #: model:ir.model.fields,field_description:ssi_rma.field_rma_supplier__partner_id
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_rma
+#: model:ir.model.fields,help:ssi_rma.field_rma_customer__company_partner_id
+#: model:ir.model.fields,help:ssi_rma.field_rma_order_mixin__company_partner_id
+#: model:ir.model.fields,help:ssi_rma.field_rma_supplier__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_rma
@@ -2328,6 +2349,21 @@ msgstr ""
 #. module: ssi_rma
 #: model:ir.model.fields,field_description:ssi_rma.field_select_detail_rma_source_picking__wizard_id
 msgid "Wizard"
+msgstr ""
+
+#. module: ssi_rma
+#: model:ir.model.fields,help:ssi_rma.field_rma_customer__state
+#: model:ir.model.fields,help:ssi_rma.field_rma_customer_line__rma_state
+#: model:ir.model.fields,help:ssi_rma.field_rma_line_mixin__rma_state
+#: model:ir.model.fields,help:ssi_rma.field_rma_order_mixin__state
+#: model:ir.model.fields,help:ssi_rma.field_rma_supplier__state
+#: model:ir.model.fields,help:ssi_rma.field_rma_supplier_line__rma_state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_rma
