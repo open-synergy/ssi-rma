@@ -4,7 +4,7 @@
 
 {
     "name": "RMA",
-    "version": "14.0.2.9.0",
+    "version": "14.0.2.9.1",
     "website": "https://simetri-sinergi.id",
     "author": "PT. Simetri Sinergi Indonesia, OpenSynergy Indonesia",
     "license": "AGPL-3",
